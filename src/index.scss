@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --font-destop-large: 28px;
+  --font-destop-small: 20px;
+
+  --font-mobile-large: 20px;
+  --font-mobile-small: 14px;
+}
+
+body {
+  font-size: 62.5%;
+  box-sizing: border-box;
+
+}
+
+* {
+  box-sizing: inherit;
+  margin: 0;
+}
+
+#root {
+  height: 100vh;
+  position: relative;
+}
+
+input:focus {
+  outline: none;
+}

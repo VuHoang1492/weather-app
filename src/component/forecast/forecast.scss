@@ -1,0 +1,66 @@
+.forecast-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+
+    @media (max-width: 912px) {
+        gap: 32px;
+    }
+
+    .forecast-temp {
+        display: flex;
+        flex-direction: row;
+        overflow-x: scroll;
+        width: 100%;
+        scrollbar-width: thin;
+        scrollbar-color: #ffffff rgba($color: #000000, $alpha: 0);
+
+        .forecast-temp_item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: var(--font-destop-small);
+
+            @media (max-width: 912px) {
+                font-size: var(--font-mobile-small);
+
+                .icon {
+                    transform: scale(.8);
+                }
+            }
+
+            .icon {
+                height: 100px;
+                width: 100px;
+            }
+        }
+
+
+    }
+
+    .air-polution {
+        display: flex;
+        flex-direction: row;
+        justify-content: left;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-size: var(--font-destop-small);
+
+        @media (max-width: 912px) {
+            font-size: var(--font-mobile-small);
+            flex-wrap: nowrap;
+            overflow-x: scroll;
+        }
+
+        .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 64px;
+            width: 64px;
+
+        }
+
+
+    }
+}

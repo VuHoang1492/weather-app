@@ -1,0 +1,181 @@
+.info-warper {
+    height: max-content;
+    width: 1000px;
+    background-color: rgba($color: #000000, $alpha: 0.5);
+    border-radius: 16px;
+    box-shadow: 1px 1px 5px 0px rgba($color: #000000, $alpha: 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 32px 48px 32px;
+    color: #ffffff;
+
+
+
+    .search-bar {
+        position: relative;
+
+        input {
+            height: 50px;
+            width: 100%;
+            background-color: rgba($color: #000000, $alpha: 0);
+            border-radius: 30px;
+            padding: 0 20px;
+            border: none;
+            border: solid 1px rgba($color: #ffffff, $alpha: 0.5);
+
+            font-size: var(--font-destop-small);
+            font-weight: 700;
+            color: white;
+            transition: all .2s ease-in-out;
+
+            @media (max-width: 912px) {
+                height: 32px;
+                font-size: var(--font-mobile-small);
+            }
+
+        }
+
+        input:focus {
+            box-shadow: 1px 1px 10px 0px rgba($color: #ffffff, $alpha: 0.5);
+            border: none;
+        }
+
+        input::placeholder {
+            color: #ffffff;
+        }
+
+        #btn {
+
+            font-size: var(--font-destop-small);
+            position: absolute;
+            right: 5%;
+            top: calc(50% - 18px);
+            font-weight: 900;
+            cursor: pointer;
+
+            @media (max-width: 912px) {
+                font-size: var(--font-mobile-small);
+                top: calc(50% - 9px);
+            }
+        }
+
+    }
+
+    .card-body {
+        color: #ffffff;
+        font-size: var(--font-destop-small);
+        font-weight: 700;
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        .grid {
+            display: grid;
+            grid-template-columns: 60% 40%;
+            grid-template-areas:
+                "forecast temp-des"
+                "forecast humidity-wind";
+            gap: 20px;
+            height: 100%;
+            width: 100%;
+            margin-top: 32px;
+
+
+
+
+
+            .temp-des {
+                grid-area: temp-des;
+                font-weight: 700;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 4px;
+
+                div {
+                    text-align: center;
+                }
+
+                div.temp-name {
+                    font-size: var(--font-destop-large);
+                }
+
+                div.description {
+                    font-size: var(--font-destop-small);
+                }
+
+                .icon {
+                    height: 100px;
+                    width: 100px;
+                    -webkit-transition: all .3s ease-in-out;
+                    -moz-transition: all .3s ease-in-out;
+                    transition: all .3s ease-in-out;
+                }
+
+
+            }
+
+
+            .humidity-wind {
+                grid-area: humidity-wind;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                font-size: var(--font-destop-large);
+                font-weight: 700;
+            }
+
+            .forecast {
+                grid-area: forecast;
+                width: 100%;
+                margin-top: 100px;
+
+            }
+        }
+    }
+
+    @media (max-width: 912px) {
+        width: 100%;
+
+
+        .card-body {
+
+            .grid {
+                grid-template-columns: 100%;
+                grid-template-areas:
+                    "temp-des"
+                    "humidity-wind"
+                    "forecast";
+
+                div.temp-name {
+
+                    font-size: var(--font-mobile-large) !important;
+                }
+
+                div.description {
+                    font-size: var(--font-mobile-small) !important;
+                }
+
+                .humidity-wind {
+                    font-size: var(--font-mobile-large) !important;
+
+                }
+
+                .forecast {
+                    margin-top: 16px;
+
+                }
+            }
+        }
+
+    }
+
+}
